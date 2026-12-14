@@ -84,6 +84,12 @@ python showcase/render.py low eigen   # one clip, quick preview
 
 ---
 
+## Sample output
+
+[`sample_output/`](sample_output/) holds output saved from panchi itself, moved here from the main repository: the [panchi 2.0 tour](sample_output/panchi_2_0_tour.ipynb) and [exact eigenvalues](sample_output/eigen_tour.ipynb) notebooks, a [LaTeX rendering showcase](sample_output/latex_showcase.md), and plots and clips from the matplotlib and manim backends.
+
+---
+
 ## Notebooks
 
 | #   | Notebook                                                                            | Topics                                                      | Strang reference |
